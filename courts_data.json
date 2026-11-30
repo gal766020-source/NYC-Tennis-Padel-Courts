@@ -1,6 +1,6 @@
 {
   "meta": {
-    "last_updated": "2026-11-23T17:28:45Z",
+    "last_updated": "2026-11-30T18:27:53Z",
     "source": "NYC Open Data + Geoapify + curated padel",
     "total_courts": 109
   },
@@ -69,7 +69,7 @@
       "name": "Randall's Island Park Tennis",
       "sport": "tennis",
       "location": "outdoor",
-      "surface": "clay",
+      "surface": "hard",
       "access": "permit",
       "address": "Manhattan, NY",
       "lat": 40.792617,
@@ -654,7 +654,7 @@
       "name": "Riverside Park Tennis",
       "sport": "tennis",
       "location": "outdoor",
-      "surface": "clay",
+      "surface": "hard",
       "access": "permit",
       "address": "Manhattan, NY",
       "lat": 40.811746,
